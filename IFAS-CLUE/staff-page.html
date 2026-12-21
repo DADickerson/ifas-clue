@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+	<!-- Basic Page Needs
+	================================================== -->
+	<meta charset="utf-8">
+	<title>Our Faculty | UF/IFAS Center for Land Use Efficiency</title>
+	<meta name="description" content="Meet the faculty of the UF/IFAS Center for Land Use Efficiency.">
+
+	<!-- Mobile Specific Metas
+	================================================== -->
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<!-- Favicons
+	================================================== -->
+	<link rel="icon" type="image/png" href="images/favicon.png">
+	<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+	<!-- CSS & Scripts
+	================================================== -->
+	<link rel="stylesheet" href="css/uikit.min.css">
+	<link rel="stylesheet" href="css/layout.css?v=2">
+	<link rel="stylesheet" href="css/site.css?v=2">
+
+	<script src="js/jquery.js"></script>
+	<script src="js/uikit.min.js"></script>
+	<script src="js/uikit-icons.min.js"></script>
+	<script src="js/site.js?v=2"></script>
+
+</head>
+<body>
+
+<!-- Header (same on every page - edit the menu here AND in the mobile menu below)
+================================================== -->
+<div class="header uk-background-primary">
+	<div class="uk-container-alt header-bar">
+		<a href="index.html" class="header-logo"><img src="images/nav-logo.png" class="logo" alt="UF/IFAS Center for Land Use Efficiency (CLUE)"></a>
+		<nav class="header-nav uk-visible@l" aria-label="Main">
+			<ul class="nav">
+					<li><a href="main-page.html">About Us</a></li>
+					<li><a href="staff-page.html" class="is-current">Faculty</a></li>
+					<li><a href="https://clue.ifas.ufl.edu/agricultural-bmps/" target="_blank" rel="noopener">Agriculture</a></li>
+					<li><a href="sub-topic.html">Horticulture</a></li>
+					<li><a href="https://clue.ifas.ufl.edu/community-and-environment/" target="_blank" rel="noopener">Community &amp; Environment</a></li>
+					<li><a href="blog-main.html">News</a></li>
+					<li><a href="contact.html">Contact</a></li>
+			</ul>
+		</nav>
+		<div class="header-tools">
+			<button type="button" class="search-toggle" aria-label="Search" aria-expanded="false" aria-controls="header-search"><span uk-icon="icon: search; ratio: 1.1"></span></button>
+			<a href="#mobile-menu" class="menu-toggle uk-hidden@l" uk-toggle aria-label="Open menu"><span uk-icon="icon: menu; ratio: 1.5"></span></a>
+		</div>
+	</div>
+	<!-- Search panel (opens from the magnifying glass) -->
+	<div id="header-search" class="header-search" hidden>
+		<div class="uk-container-alt">
+			<form class="search-form" role="search" onsubmit="return false;">
+				<input class="uk-input site-search-input" type="search" placeholder="Search the CLUE site&hellip;" aria-label="Search this site">
+				<button type="submit">Go</button>
+				<ul class="site-search-results" hidden></ul>
+			</form>
+		</div>
+	</div>
+</div>
+
+<!-- Mobile menu
+================================================== -->
+<div id="mobile-menu" uk-offcanvas="overlay: true; flip: true">
+	<div class="uk-offcanvas-bar">
+		<button class="uk-offcanvas-close" type="button" uk-close aria-label="Close menu"></button>
+		<ul class="uk-nav mobile-nav">
+			<li><a href="index.html">Home</a></li>
+			<li><a href="main-page.html">About Us</a></li>
+			<li><a href="staff-page.html" class="is-current">Faculty</a></li>
+			<li><a href="https://clue.ifas.ufl.edu/agricultural-bmps/" target="_blank" rel="noopener">Agriculture</a></li>
+			<li><a href="sub-topic.html">Horticulture</a></li>
+			<li><a href="https://clue.ifas.ufl.edu/community-and-environment/" target="_blank" rel="noopener">Community &amp; Environment</a></li>
+			<li><a href="blog-main.html">News</a></li>
+			<li><a href="contact.html">Contact</a></li>
+		</ul>
+		<form class="search-form mobile-search" role="search" onsubmit="return false;">
+			<input class="uk-input site-search-input" type="search" placeholder="Search" aria-label="Search this site">
+			<button type="submit">Go</button>
+			<ul class="site-search-results" hidden></ul>
+		</form>
+	</div>
+</div>
+
+<!-- Hero
+================================================== -->
+<div class="page-banner" style="background-image:url('images/hero-3.png');" role="img" aria-label="CLUE faculty in a greenhouse"></div>
+
+
+<!-- Our Faculty
+================================================== -->
+<div class="uk-section uk-section-small">
+	<div class="uk-container">
+		<p class="breadcrumbs"><span><a href="index.html">Home</a></span> <span>/</span> <span><a href="main-page.html">About</a></span> <span>/</span> <span>Faculty</span></p>
+		<h1 class="uk-text-primary page-title border-title long">Our Faculty</h1>
+		<div class="uk-child-width-1-1 uk-child-width-1-3@s uk-grid-match faculty-grid" uk-grid uk-height-match="target: > div > .faculty-card h3; row: true">
+			<div>
+				<div class="faculty-card">
+					<div class="faculty-card-top">
+						<span class="faculty-photo"><img src="images/dr-dukes-small.png" alt="Dr. Michael Dukes"></span>
+						<a href="staff-member.html" class="faculty-contact">Profile</a>
+					</div>
+					<h3 class="border-title full uk-text-primary">Dr. Michael Dukes</h3>
+					<p>Director</p>
+				</div>
+			</div>
+			<div>
+				<div class="faculty-card">
+					<div class="faculty-card-top">
+						<span class="faculty-photo"><img src="images/dr-andrea.png" alt="Dr. Andrea Albertin"></span>
+						<a href="staff-member.html" class="faculty-contact">Contact</a><!-- TODO: make a profile page for this person (copy staff-member.html) and link it here -->
+					</div>
+					<h3 class="border-title full uk-text-primary">Dr. Andrea Albertin</h3>
+					<p>Water Resources Regional Specialized Agent</p>
+				</div>
+			</div>
+			<div>
+				<div class="faculty-card">
+					<div class="faculty-card-top">
+						<span class="faculty-photo"><img src="images/dr-eban.png" alt="Dr. Eban Bean"></span>
+						<a href="staff-member.html" class="faculty-contact">Contact</a><!-- TODO: make a profile page for this person (copy staff-member.html) and link it here -->
+					</div>
+					<h3 class="border-title full uk-text-primary">Dr. Eban Bean</h3>
+					<p>Agricultural and Biological Engineering</p>
+				</div>
+			</div>
+			<div>
+				<div class="faculty-card">
+					<div class="faculty-card-top">
+						<span class="faculty-photo"><img src="images/dr-cathrine.png" alt="Dr. Catherine Campbell"></span>
+						<a href="staff-member.html" class="faculty-contact">Contact</a><!-- TODO: make a profile page for this person (copy staff-member.html) and link it here -->
+					</div>
+					<h3 class="border-title full uk-text-primary">Dr. Catherine Campbell</h3>
+					<p>Family, Youth and Community Sciences</p>
+				</div>
+			</div>
+			<div>
+				<div class="faculty-card">
+					<div class="faculty-card-top">
+						<span class="faculty-photo"><img src="images/dr-gail.png" alt="Dr. Gail Hansen"></span>
+						<a href="staff-member.html" class="faculty-contact">Contact</a><!-- TODO: make a profile page for this person (copy staff-member.html) and link it here -->
+					</div>
+					<h3 class="border-title full uk-text-primary">Dr. Gail Hansen</h3>
+					<p>Environmental Horticulture</p>
+				</div>
+			</div>
+			<div>
+				<div class="faculty-card">
+					<div class="faculty-card-top">
+						<span class="faculty-photo"><img src="images/dr-basil.png" alt="Dr. Basil Iannone"></span>
+						<a href="staff-member.html" class="faculty-contact">Contact</a><!-- TODO: make a profile page for this person (copy staff-member.html) and link it here -->
+					</div>
+					<h3 class="border-title full uk-text-primary">Dr. Basil Iannone</h3>
+					<p>School of Forest Resources and Conservation*</p>
+				</div>
+			</div>
+			<div>
+				<div class="faculty-card">
+					<div class="faculty-card-top">
+						<span class="faculty-photo"><img src="images/dr-pierce.png" alt="Dr. Pierce Jones"></span>
+						<a href="staff-member.html" class="faculty-contact">Contact</a><!-- TODO: make a profile page for this person (copy staff-member.html) and link it here -->
+					</div>
+					<h3 class="border-title full uk-text-primary">Dr. Pierce Jones</h3>
+					<p>Program for Resource Efficient Communities Director</p>
+				</div>
+			</div>
+			<div>
+				<div class="faculty-card">
+					<div class="faculty-card-top">
+						<span class="faculty-photo"><img src="images/dr-hyak.png" alt="Dr. Hayk Khachatryan"></span>
+						<a href="staff-member.html" class="faculty-contact">Contact</a><!-- TODO: make a profile page for this person (copy staff-member.html) and link it here -->
+					</div>
+					<h3 class="border-title full uk-text-primary">Dr. Hayk Khachatryan</h3>
+					<p>Economics</p>
+				</div>
+			</div>
+			<div>
+				<div class="faculty-card">
+					<div class="faculty-card-top">
+						<span class="faculty-photo"><img src="images/m-jenn.png" alt="M. Jennison Kipp"></span>
+						<a href="staff-member.html" class="faculty-contact">Contact</a><!-- TODO: make a profile page for this person (copy staff-member.html) and link it here -->
+					</div>
+					<h3 class="border-title full uk-text-primary">M. Jennison Kipp</h3>
+					<p>Program for Resource Efficient Communities</p>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+
+<!-- Affiliated Faculty
+     TODO: the original file repeated the faculty above here - add the real affiliated faculty
+================================================== -->
+<div class="uk-section">
+	<div class="uk-container">
+		<h2 class="uk-text-primary page-title border-title long">Affiliated Faculty</h2>
+		<div class="uk-child-width-1-1 uk-child-width-1-3@s uk-grid-match faculty-grid" uk-grid uk-height-match="target: > div > .faculty-card h3; row: true">
+			<div>
+				<div class="faculty-card">
+					<div class="faculty-card-top">
+						<span class="faculty-photo"><span class="faculty-photo-ph"><span uk-icon="icon: user; ratio: 2.2"></span></span></span>
+						<a href="staff-member.html" class="faculty-contact">Contact</a>
+					</div>
+					<h3 class="border-title full uk-text-primary">Affiliated Faculty Name</h3>
+					<p>Department</p>
+				</div>
+			</div>
+			<div>
+				<div class="faculty-card">
+					<div class="faculty-card-top">
+						<span class="faculty-photo"><span class="faculty-photo-ph"><span uk-icon="icon: user; ratio: 2.2"></span></span></span>
+						<a href="staff-member.html" class="faculty-contact">Contact</a>
+					</div>
+					<h3 class="border-title full uk-text-primary">Affiliated Faculty Name</h3>
+					<p>Department</p>
+				</div>
+			</div>
+			<div>
+				<div class="faculty-card">
+					<div class="faculty-card-top">
+						<span class="faculty-photo"><span class="faculty-photo-ph"><span uk-icon="icon: user; ratio: 2.2"></span></span></span>
+						<a href="staff-member.html" class="faculty-contact">Contact</a>
+					</div>
+					<h3 class="border-title full uk-text-primary">Affiliated Faculty Name</h3>
+					<p>Department</p>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+
+<div class="uk-section uk-section-muted border-top primary">
+	<div class="uk-container uk-text-center">
+		<h2 class="uk-text-primary uppercase">Interested in becoming an affiliate faculty member?</h2>
+		<p><a href="https://clue.ifas.ufl.edu/faculty/affiliate-faculty-process/" target="_blank" rel="noopener" class="uk-button uk-button-primary">Affiliate Faculty Process</a></p>
+	</div>
+</div>
+
+
+<!-- Footer (same on every page)
+================================================== -->
+<div class="footer uk-section uk-section-primary uk-section-small">
+	<div class="uk-container-alt">
+
+		<div class="uk-flex-middle" uk-grid>
+			<div class="uk-width-1-1 uk-width-1-3@m uk-text-center uk-text-left@m">
+				<a href="index.html" title="Home"><img src="images/uf-sig.png" class="logo" alt="University of Florida"></a>
+			</div>
+			<div class="uk-width-1-1 uk-width-expand@m">
+				<ul class="footer-social">
+					<li><a href="https://x.com/UF_CLUE/" target="_blank" rel="noopener" aria-label="CLUE on X (Twitter)"><span uk-icon="icon: twitter; ratio: 1.1"></span></a></li>
+					<li><a href="https://www.linkedin.com/company/uf-ifas-clue/" target="_blank" rel="noopener" aria-label="CLUE on LinkedIn"><span uk-icon="icon: linkedin; ratio: 1.1"></span></a></li>
+				</ul>
+			</div>
+		</div>
+
+		<div class="uk-child-width-1-2 uk-child-width-1-4@m uk-text-light footer-cols" uk-grid>
+			<div>
+				<h4 class="border-title short">Contact</h4>
+				<p><strong><a href="mailto:name@example.com">Site Feedback</a></strong><br><a href="https://ifas.ufl.edu/" target="_blank" rel="noopener">UF/IFAS Communications</a><br>2343 Mowry Rd. Bldg. 69<br>Gainesville, FL 32611<br><a href="tel:+13523922411">(352) 392-2411</a></p>
+			</div>
+			<div>
+				<h4 class="border-title short">CLUE Programs</h4>
+				<ul class="uk-list">
+					<li><a href="https://bmp.ifas.ufl.edu/" target="_blank" rel="noopener">Agricultural BMP Program</a></li>
+					<li><a href="https://ffl.ifas.ufl.edu/" target="_blank" rel="noopener">Florida-Friendly Landscaping&trade;</a></li>
+					<li><a href="https://gardeningsolutions.ifas.ufl.edu/mastergardener/" target="_blank" rel="noopener">Master Gardener Volunteers</a></li>
+					<li><a href="https://gardeningsolutions.ifas.ufl.edu/" target="_blank" rel="noopener">Gardening Solutions</a></li>
+				</ul>
+			</div>
+			<div>
+				<h4 class="border-title short">Information</h4>
+				<ul class="uk-list">
+					<li><a href="https://edis.ifas.ufl.edu/" target="_blank" rel="noopener">Ask IFAS (EDIS)</a></li>
+					<li><a href="https://sfyl.ifas.ufl.edu/find-your-local-office/" target="_blank" rel="noopener">Find Your Local Office</a></li>
+					<li><a href="https://blogs.ifas.ufl.edu/news/" target="_blank" rel="noopener">UF/IFAS News</a></li>
+					<li><a href="https://www.uff.ufl.edu/give-now/?fund_id=019305" target="_blank" rel="noopener">Make a Gift to CLUE</a></li>
+				</ul>
+			</div>
+			<div>
+				<h4 class="border-title short">Policy</h4>
+				<ul class="uk-list">
+					<li><a href="https://accessibility.ufl.edu/" target="_blank" rel="noopener">Accessibility</a></li>
+					<li><a href="https://privacy.ufl.edu/privacy-policies-and-procedures/onlineinternet-privacy-statement/" target="_blank" rel="noopener">Privacy Statement</a></li>
+					<li><a href="https://sfyl.ifas.ufl.edu/" target="_blank" rel="noopener">UF/IFAS Extension</a></li>
+					<li><a href="https://www.ufl.edu/" target="_blank" rel="noopener">University of Florida</a></li>
+				</ul>
+			</div>
+		</div>
+
+		<p class="footer-copy">&copy; <span data-current-year>2026</span> University of Florida, UF/IFAS Center for Land Use Efficiency. An Equal Opportunity Institution.</p>
+
+	</div>
+</div>
+
+</body>
+</html>

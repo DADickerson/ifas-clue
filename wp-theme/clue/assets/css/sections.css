@@ -1,0 +1,41 @@
+/* UF/IFAS CLUE WordPress theme: changes to the static styles made necessary by WordPress markup
+   (headings in document order, real lists, search forms). Loaded after site.css. */
+
+.uk-hidden-visually { position: absolute !important; width: 1px !important; height: 1px !important; padding: 0 !important; margin: -1px !important; overflow: hidden !important; clip: rect(0 0 0 0) !important; white-space: nowrap !important; border: 0 !important; }
+.skip-link:focus { position: fixed !important; top: 10px; left: 10px; width: auto !important; height: auto !important; clip: auto !important; z-index: 10000; background: #fff; color: var(--primary) !important; padding: 10px 16px !important; }
+[hidden] { display: none !important; }
+
+/* Headings that were <div>/<h4> in the static build but are real headings now */
+h2.callout-title { font-weight: 400; letter-spacing: 0; text-transform: none; margin-top: 0; }
+.footer-heading { font-size: 1.2em; font-weight: 400; letter-spacing: 0; text-transform: inherit; margin: 0 0 14px; }
+.quick-links-heading { font-size: 1.2em; font-weight: 400; letter-spacing: 0; }
+.news-card h2.news-card-title { margin: 0 0 14px; font-size: 1.4em; line-height: 1.25; letter-spacing: .05em; font-weight: 400; }
+.news-card h2.news-card-title a { color: inherit !important; text-decoration: none; }
+.news-card h2.news-card-title a:hover { color: var(--secondary) !important; }
+h2.sidebar-label { font-family: inherit; font-weight: 400; line-height: inherit; }
+.sidebar-story h3 { margin: 0 0 8px; text-transform: none; font-size: 1.05em; line-height: 1.3; letter-spacing: 0; }
+.search-form2 .sidebar-label { display: block; }
+
+/* Faculty grid is a list now */
+ul.faculty-grid { list-style: none; padding: 0; }
+.faculty-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+/* WordPress text in sections */
+.focus-lead p, .focus-note p { margin: 0 0 1em; }
+.focus-lead > :last-child, .focus-note > :last-child { margin-bottom: 0; }
+.county-help p { margin: 10px 0 0; font-size: .9em; }
+
+/* Pagination */
+.news-pagination ul { list-style: none; padding: 0; display: flex; gap: 8px; flex-wrap: wrap; }
+.news-pagination a, .news-pagination span { display: inline-block; padding: 6px 12px; border: 1px solid #e3e4ea; text-decoration: none; }
+.news-pagination .current { background: var(--primary); color: #fff; border-color: var(--primary); }
+
+/* Story body from the block editor */
+.story-article .wp-block-image img, .story-article figure img { max-width: 100%; height: auto; }
+.story-article h2 { font-size: 1.6em; letter-spacing: .05em; }
+
+/* Search results */
+.search-rows { list-style: none; padding: 0; }
+.search-rows li { border-bottom: 1px solid #e3e4ea; padding: 14px 0; }
+.search-rows .search-type { display: block; font-size: .8em; text-transform: uppercase; color: #8a8c96; letter-spacing: .5px; }
+.search-rows a { font-size: 1.15em; text-decoration: none; }

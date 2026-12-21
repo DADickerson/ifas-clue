@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+	<!-- Basic Page Needs
+	================================================== -->
+	<meta charset="utf-8">
+	<title>Plants | UF/IFAS Center for Land Use Efficiency</title>
+	<meta name="description" content="Plant and landscape resources from the UF/IFAS Center for Land Use Efficiency.">
+
+	<!-- Mobile Specific Metas
+	================================================== -->
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<!-- Favicons
+	================================================== -->
+	<link rel="icon" type="image/png" href="images/favicon.png">
+	<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+	<!-- CSS & Scripts
+	================================================== -->
+	<link rel="stylesheet" href="css/uikit.min.css">
+	<link rel="stylesheet" href="css/layout.css?v=2">
+	<link rel="stylesheet" href="css/site.css?v=2">
+
+	<script src="js/jquery.js"></script>
+	<script src="js/uikit.min.js"></script>
+	<script src="js/uikit-icons.min.js"></script>
+	<script src="js/site.js?v=2"></script>
+
+</head>
+<body>
+
+<!-- Header (same on every page - edit the menu here AND in the mobile menu below)
+================================================== -->
+<div class="header uk-background-primary">
+	<div class="uk-container-alt header-bar">
+		<a href="index.html" class="header-logo"><img src="images/nav-logo.png" class="logo" alt="UF/IFAS Center for Land Use Efficiency (CLUE)"></a>
+		<nav class="header-nav uk-visible@l" aria-label="Main">
+			<ul class="nav">
+					<li><a href="main-page.html">About Us</a></li>
+					<li><a href="staff-page.html">Faculty</a></li>
+					<li><a href="https://clue.ifas.ufl.edu/agricultural-bmps/" target="_blank" rel="noopener">Agriculture</a></li>
+					<li><a href="sub-topic.html" class="is-current">Horticulture</a></li>
+					<li><a href="https://clue.ifas.ufl.edu/community-and-environment/" target="_blank" rel="noopener">Community &amp; Environment</a></li>
+					<li><a href="blog-main.html">News</a></li>
+					<li><a href="contact.html">Contact</a></li>
+			</ul>
+		</nav>
+		<div class="header-tools">
+			<button type="button" class="search-toggle" aria-label="Search" aria-expanded="false" aria-controls="header-search"><span uk-icon="icon: search; ratio: 1.1"></span></button>
+			<a href="#mobile-menu" class="menu-toggle uk-hidden@l" uk-toggle aria-label="Open menu"><span uk-icon="icon: menu; ratio: 1.5"></span></a>
+		</div>
+	</div>
+	<!-- Search panel (opens from the magnifying glass) -->
+	<div id="header-search" class="header-search" hidden>
+		<div class="uk-container-alt">
+			<form class="search-form" role="search" onsubmit="return false;">
+				<input class="uk-input site-search-input" type="search" placeholder="Search the CLUE site&hellip;" aria-label="Search this site">
+				<button type="submit">Go</button>
+				<ul class="site-search-results" hidden></ul>
+			</form>
+		</div>
+	</div>
+</div>
+
+<!-- Mobile menu
+================================================== -->
+<div id="mobile-menu" uk-offcanvas="overlay: true; flip: true">
+	<div class="uk-offcanvas-bar">
+		<button class="uk-offcanvas-close" type="button" uk-close aria-label="Close menu"></button>
+		<ul class="uk-nav mobile-nav">
+			<li><a href="index.html">Home</a></li>
+			<li><a href="main-page.html">About Us</a></li>
+			<li><a href="staff-page.html">Faculty</a></li>
+			<li><a href="https://clue.ifas.ufl.edu/agricultural-bmps/" target="_blank" rel="noopener">Agriculture</a></li>
+			<li><a href="sub-topic.html" class="is-current">Horticulture</a></li>
+			<li><a href="https://clue.ifas.ufl.edu/community-and-environment/" target="_blank" rel="noopener">Community &amp; Environment</a></li>
+			<li><a href="blog-main.html">News</a></li>
+			<li><a href="contact.html">Contact</a></li>
+		</ul>
+		<form class="search-form mobile-search" role="search" onsubmit="return false;">
+			<input class="uk-input site-search-input" type="search" placeholder="Search" aria-label="Search this site">
+			<button type="submit">Go</button>
+			<ul class="site-search-results" hidden></ul>
+		</form>
+	</div>
+</div>
+
+<!-- Hero
+================================================== -->
+<div class="page-banner" style="background-image:url('images/hero-2.png');" role="img" aria-label="Sunset over a Florida lake"></div>
+
+
+<!-- Body
+================================================== -->
+<div class="uk-section uk-section-muted">
+	<div class="uk-container">
+		<div class="uk-grid-large" uk-grid>
+			<div class="uk-width-3-5@m">
+				<p class="breadcrumbs"><span><a href="index.html">Home</a></span> <span>/</span> <span>Horticulture</span> <span>/</span> <span>Plants</span></p>
+				<h1 class="uk-text-primary page-title border-title full">Plants</h1>
+				<p class="uk-text-lead">Whether you&rsquo;re thinking of adding a tree to your landscape, choosing a lawngrass, or looking for colorful flowers, this section offers information about plants common to Florida yards.</p>
+				<p>If you already know what plant you&rsquo;re looking for, try searching the <a href="https://gardeningsolutions.ifas.ufl.edu/" target="_blank" rel="noopener" class="text-link">Gardening Solutions Plant Database</a>.</p>
+
+				<!-- TODO: each item links to Gardening Solutions - point them at the exact topic pages -->
+				<ul class="arrow-list uk-text-primary">
+					<li><a href="https://gardeningsolutions.ifas.ufl.edu/" target="_blank" rel="noopener">Edibles - Not Just Vegetables</a></li>
+					<li><a href="https://gardeningsolutions.ifas.ufl.edu/" target="_blank" rel="noopener">Houseplants</a></li>
+					<li><a href="https://gardeningsolutions.ifas.ufl.edu/" target="_blank" rel="noopener">Ornamentals - Flowers and Foliage</a></li>
+					<li><a href="https://gardeningsolutions.ifas.ufl.edu/" target="_blank" rel="noopener">Trees &amp; Shrubs</a></li>
+				</ul>
+			</div>
+
+			<div class="uk-width-expand@m">
+				<div class="quick-links-box">
+					<h4 class="uk-text-primary border-title short uppercase">Quick Links</h4>
+					<ul class="quick-links">
+						<li>Edibles
+							<ul>
+								<li><a href="https://gardeningsolutions.ifas.ufl.edu/" target="_blank" rel="noopener">Vegetables</a></li>
+								<li><a href="https://gardeningsolutions.ifas.ufl.edu/" target="_blank" rel="noopener">Fruits</a></li>
+							</ul>
+						</li>
+						<li><a href="https://gardeningsolutions.ifas.ufl.edu/" target="_blank" rel="noopener">Ornamentals</a></li>
+						<li><a href="https://gardeningsolutions.ifas.ufl.edu/" target="_blank" rel="noopener">Houseplants</a></li>
+						<li>Trees and Shrubs
+							<ul>
+								<li><a href="https://gardeningsolutions.ifas.ufl.edu/" target="_blank" rel="noopener">Trees</a></li>
+								<li><a href="https://gardeningsolutions.ifas.ufl.edu/" target="_blank" rel="noopener">Shrubs</a></li>
+								<li><a href="https://gardeningsolutions.ifas.ufl.edu/" target="_blank" rel="noopener">Palms and Cycads</a></li>
+							</ul>
+						</li>
+					</ul>
+					<img src="images/plant-img.png" alt="" class="quick-links-img">
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+
+<!-- Section - Callout
+================================================== -->
+<div class="uk-section uk-section-default uk-section-small border-top primary">
+	<div class="uk-container">
+		<div class="uk-text-center">
+			<div class="uk-text-primary callout-title">Have a Gardening Question?</div>
+			<div><a href="contact.html" class="uk-button uk-button-primary">Ask Your County Office</a></div>
+		</div>
+	</div>
+</div>
+
+<!-- Footer (same on every page)
+================================================== -->
+<div class="footer uk-section uk-section-primary uk-section-small">
+	<div class="uk-container-alt">
+
+		<div class="uk-flex-middle" uk-grid>
+			<div class="uk-width-1-1 uk-width-1-3@m uk-text-center uk-text-left@m">
+				<a href="index.html" title="Home"><img src="images/uf-sig.png" class="logo" alt="University of Florida"></a>
+			</div>
+			<div class="uk-width-1-1 uk-width-expand@m">
+				<ul class="footer-social">
+					<li><a href="https://x.com/UF_CLUE/" target="_blank" rel="noopener" aria-label="CLUE on X (Twitter)"><span uk-icon="icon: twitter; ratio: 1.1"></span></a></li>
+					<li><a href="https://www.linkedin.com/company/uf-ifas-clue/" target="_blank" rel="noopener" aria-label="CLUE on LinkedIn"><span uk-icon="icon: linkedin; ratio: 1.1"></span></a></li>
+				</ul>
+			</div>
+		</div>
+
+		<div class="uk-child-width-1-2 uk-child-width-1-4@m uk-text-light footer-cols" uk-grid>
+			<div>
+				<h4 class="border-title short">Contact</h4>
+				<p><strong><a href="mailto:name@example.com">Site Feedback</a></strong><br><a href="https://ifas.ufl.edu/" target="_blank" rel="noopener">UF/IFAS Communications</a><br>2343 Mowry Rd. Bldg. 69<br>Gainesville, FL 32611<br><a href="tel:+13523922411">(352) 392-2411</a></p>
+			</div>
+			<div>
+				<h4 class="border-title short">CLUE Programs</h4>
+				<ul class="uk-list">
+					<li><a href="https://bmp.ifas.ufl.edu/" target="_blank" rel="noopener">Agricultural BMP Program</a></li>
+					<li><a href="https://ffl.ifas.ufl.edu/" target="_blank" rel="noopener">Florida-Friendly Landscaping&trade;</a></li>
+					<li><a href="https://gardeningsolutions.ifas.ufl.edu/mastergardener/" target="_blank" rel="noopener">Master Gardener Volunteers</a></li>
+					<li><a href="https://gardeningsolutions.ifas.ufl.edu/" target="_blank" rel="noopener">Gardening Solutions</a></li>
+				</ul>
+			</div>
+			<div>
+				<h4 class="border-title short">Information</h4>
+				<ul class="uk-list">
+					<li><a href="https://edis.ifas.ufl.edu/" target="_blank" rel="noopener">Ask IFAS (EDIS)</a></li>
+					<li><a href="https://sfyl.ifas.ufl.edu/find-your-local-office/" target="_blank" rel="noopener">Find Your Local Office</a></li>
+					<li><a href="https://blogs.ifas.ufl.edu/news/" target="_blank" rel="noopener">UF/IFAS News</a></li>
+					<li><a href="https://www.uff.ufl.edu/give-now/?fund_id=019305" target="_blank" rel="noopener">Make a Gift to CLUE</a></li>
+				</ul>
+			</div>
+			<div>
+				<h4 class="border-title short">Policy</h4>
+				<ul class="uk-list">
+					<li><a href="https://accessibility.ufl.edu/" target="_blank" rel="noopener">Accessibility</a></li>
+					<li><a href="https://privacy.ufl.edu/privacy-policies-and-procedures/onlineinternet-privacy-statement/" target="_blank" rel="noopener">Privacy Statement</a></li>
+					<li><a href="https://sfyl.ifas.ufl.edu/" target="_blank" rel="noopener">UF/IFAS Extension</a></li>
+					<li><a href="https://www.ufl.edu/" target="_blank" rel="noopener">University of Florida</a></li>
+				</ul>
+			</div>
+		</div>
+
+		<p class="footer-copy">&copy; <span data-current-year>2026</span> University of Florida, UF/IFAS Center for Land Use Efficiency. An Equal Opportunity Institution.</p>
+
+	</div>
+</div>
+
+</body>
+</html>

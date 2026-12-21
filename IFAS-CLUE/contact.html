@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+	<!-- Basic Page Needs
+	================================================== -->
+	<meta charset="utf-8">
+	<title>Contact Your County Office | UF/IFAS Center for Land Use Efficiency</title>
+	<meta name="description" content="Find contact details for the UF/IFAS Extension office in your Florida county.">
+
+	<!-- Mobile Specific Metas
+	================================================== -->
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<!-- Favicons
+	================================================== -->
+	<link rel="icon" type="image/png" href="images/favicon.png">
+	<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+	<!-- CSS & Scripts
+	================================================== -->
+	<link rel="stylesheet" href="css/uikit.min.css">
+	<link rel="stylesheet" href="css/layout.css?v=2">
+	<link rel="stylesheet" href="css/site.css?v=2">
+
+	<script src="js/jquery.js"></script>
+	<script src="js/uikit.min.js"></script>
+	<script src="js/uikit-icons.min.js"></script>
+	<script src="js/site.js?v=2"></script>
+
+</head>
+<body>
+
+<!-- Header (same on every page - edit the menu here AND in the mobile menu below)
+================================================== -->
+<div class="header uk-background-primary">
+	<div class="uk-container-alt header-bar">
+		<a href="index.html" class="header-logo"><img src="images/nav-logo.png" class="logo" alt="UF/IFAS Center for Land Use Efficiency (CLUE)"></a>
+		<nav class="header-nav uk-visible@l" aria-label="Main">
+			<ul class="nav">
+					<li><a href="main-page.html">About Us</a></li>
+					<li><a href="staff-page.html">Faculty</a></li>
+					<li><a href="https://clue.ifas.ufl.edu/agricultural-bmps/" target="_blank" rel="noopener">Agriculture</a></li>
+					<li><a href="sub-topic.html">Horticulture</a></li>
+					<li><a href="https://clue.ifas.ufl.edu/community-and-environment/" target="_blank" rel="noopener">Community &amp; Environment</a></li>
+					<li><a href="blog-main.html">News</a></li>
+					<li><a href="contact.html" class="is-current">Contact</a></li>
+			</ul>
+		</nav>
+		<div class="header-tools">
+			<button type="button" class="search-toggle" aria-label="Search" aria-expanded="false" aria-controls="header-search"><span uk-icon="icon: search; ratio: 1.1"></span></button>
+			<a href="#mobile-menu" class="menu-toggle uk-hidden@l" uk-toggle aria-label="Open menu"><span uk-icon="icon: menu; ratio: 1.5"></span></a>
+		</div>
+	</div>
+	<!-- Search panel (opens from the magnifying glass) -->
+	<div id="header-search" class="header-search" hidden>
+		<div class="uk-container-alt">
+			<form class="search-form" role="search" onsubmit="return false;">
+				<input class="uk-input site-search-input" type="search" placeholder="Search the CLUE site&hellip;" aria-label="Search this site">
+				<button type="submit">Go</button>
+				<ul class="site-search-results" hidden></ul>
+			</form>
+		</div>
+	</div>
+</div>
+
+<!-- Mobile menu
+================================================== -->
+<div id="mobile-menu" uk-offcanvas="overlay: true; flip: true">
+	<div class="uk-offcanvas-bar">
+		<button class="uk-offcanvas-close" type="button" uk-close aria-label="Close menu"></button>
+		<ul class="uk-nav mobile-nav">
+			<li><a href="index.html">Home</a></li>
+			<li><a href="main-page.html">About Us</a></li>
+			<li><a href="staff-page.html">Faculty</a></li>
+			<li><a href="https://clue.ifas.ufl.edu/agricultural-bmps/" target="_blank" rel="noopener">Agriculture</a></li>
+			<li><a href="sub-topic.html">Horticulture</a></li>
+			<li><a href="https://clue.ifas.ufl.edu/community-and-environment/" target="_blank" rel="noopener">Community &amp; Environment</a></li>
+			<li><a href="blog-main.html">News</a></li>
+			<li><a href="contact.html" class="is-current">Contact</a></li>
+		</ul>
+		<form class="search-form mobile-search" role="search" onsubmit="return false;">
+			<input class="uk-input site-search-input" type="search" placeholder="Search" aria-label="Search this site">
+			<button type="submit">Go</button>
+			<ul class="site-search-results" hidden></ul>
+		</form>
+	</div>
+</div>
+
+<!-- Intro
+================================================== -->
+<div class="uk-section uk-section-muted">
+	<div class="uk-container">
+		<p class="breadcrumbs"><span><a href="index.html">Home</a></span> <span>/</span> <span>Contact</span></p>
+		<h1 class="uk-text-primary page-title border-title full">Contact Your County Office</h1>
+		<p class="uk-text-lead uk-width-4-5@m">Within Florida, each county Extension office chooses whether it wishes to participate in the Master Gardener Volunteer program. Active counties select a Master Gardener Volunteer Coordinator, typically the horticulture Extension agent for that county, who coordinates that county&rsquo;s volunteer recruiting, training, and management efforts.</p>
+	</div>
+</div>
+
+
+<!-- County finder
+     County details live in js/site.js (COUNTY_OFFICES). Alachua is filled in; add the others there.
+================================================== -->
+<div class="uk-section">
+	<div class="uk-container">
+		<div class="county-finder" uk-grid>
+			<div class="uk-width-1-1 uk-width-1-3@m">
+				<label for="county-select" class="county-label">Select your county</label>
+				<select id="county-select" class="uk-select county-select">
+						<option value="Alachua" selected>Alachua</option>
+						<option value="Baker">Baker</option>
+						<option value="Bay">Bay</option>
+						<option value="Bradford">Bradford</option>
+						<option value="Brevard">Brevard</option>
+						<option value="Broward">Broward</option>
+						<option value="Calhoun">Calhoun</option>
+						<option value="Charlotte">Charlotte</option>
+						<option value="Citrus">Citrus</option>
+						<option value="Clay">Clay</option>
+						<option value="Collier">Collier</option>
+						<option value="Columbia">Columbia</option>
+						<option value="DeSoto">DeSoto</option>
+						<option value="Dixie">Dixie</option>
+						<option value="Duval">Duval</option>
+						<option value="Escambia">Escambia</option>
+						<option value="Flagler">Flagler</option>
+						<option value="Franklin">Franklin</option>
+						<option value="Gadsden">Gadsden</option>
+						<option value="Gilchrist">Gilchrist</option>
+						<option value="Glades">Glades</option>
+						<option value="Gulf">Gulf</option>
+						<option value="Hamilton">Hamilton</option>
+						<option value="Hardee">Hardee</option>
+						<option value="Hendry">Hendry</option>
+						<option value="Hernando">Hernando</option>
+						<option value="Highlands">Highlands</option>
+						<option value="Hillsborough">Hillsborough</option>
+						<option value="Holmes">Holmes</option>
+						<option value="Indian River">Indian River</option>
+						<option value="Jackson">Jackson</option>
+						<option value="Jefferson">Jefferson</option>
+						<option value="Lafayette">Lafayette</option>
+						<option value="Lake">Lake</option>
+						<option value="Lee">Lee</option>
+						<option value="Leon">Leon</option>
+						<option value="Levy">Levy</option>
+						<option value="Liberty">Liberty</option>
+						<option value="Madison">Madison</option>
+						<option value="Manatee">Manatee</option>
+						<option value="Marion">Marion</option>
+						<option value="Martin">Martin</option>
+						<option value="Miami-Dade">Miami-Dade</option>
+						<option value="Monroe">Monroe</option>
+						<option value="Nassau">Nassau</option>
+						<option value="Okaloosa">Okaloosa</option>
+						<option value="Okeechobee">Okeechobee</option>
+						<option value="Orange">Orange</option>
+						<option value="Osceola">Osceola</option>
+						<option value="Palm Beach">Palm Beach</option>
+						<option value="Pasco">Pasco</option>
+						<option value="Pinellas">Pinellas</option>
+						<option value="Polk">Polk</option>
+						<option value="Putnam">Putnam</option>
+						<option value="St. Johns">St. Johns</option>
+						<option value="St. Lucie">St. Lucie</option>
+						<option value="Santa Rosa">Santa Rosa</option>
+						<option value="Sarasota">Sarasota</option>
+						<option value="Seminole">Seminole</option>
+						<option value="Sumter">Sumter</option>
+						<option value="Suwannee">Suwannee</option>
+						<option value="Taylor">Taylor</option>
+						<option value="Union">Union</option>
+						<option value="Volusia">Volusia</option>
+						<option value="Wakulla">Wakulla</option>
+						<option value="Walton">Walton</option>
+						<option value="Washington">Washington</option>
+				</select>
+				<p class="county-help">Don&rsquo;t see your coordinator? Use the statewide <a href="https://sfyl.ifas.ufl.edu/find-your-local-office/" target="_blank" rel="noopener" class="text-link">Find Your Local Office</a> directory.</p>
+			</div>
+			<div class="uk-width-1-1 uk-width-expand@m">
+				<div class="county-card" aria-live="polite">
+					<div class="county-map"><img src="images/small-map.png" alt="Map of Alachua County" id="county-map-img"><span class="county-map-ph" uk-icon="icon: location; ratio: 3" hidden></span></div>
+					<dl class="county-details">
+						<div><dt>County</dt><dd data-field="county">Alachua</dd></div>
+						<div><dt>Coordinator</dt><dd data-field="coordinator">Cynthia Nazario-Leary</dd></div>
+						<div><dt>Phone</dt><dd data-field="phone">352 955-2402</dd></div>
+						<div><dt>Fax</dt><dd data-field="fax">352 334-0122</dd></div>
+						<div><dt>Email</dt><dd data-field="email">TBD</dd></div>
+					</dl>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+
+<!-- Section - Callout
+================================================== -->
+<div class="uk-section uk-section-default uk-section-small border-top primary">
+	<div class="uk-container">
+		<div class="uk-text-center">
+			<div class="uk-text-primary callout-title">Grow With Us</div>
+			<div><a href="https://gardeningsolutions.ifas.ufl.edu/mastergardener/" target="_blank" rel="noopener" class="uk-button uk-button-primary">Become a Master Gardener</a></div>
+		</div>
+	</div>
+</div>
+
+<!-- Footer (same on every page)
+================================================== -->
+<div class="footer uk-section uk-section-primary uk-section-small">
+	<div class="uk-container-alt">
+
+		<div class="uk-flex-middle" uk-grid>
+			<div class="uk-width-1-1 uk-width-1-3@m uk-text-center uk-text-left@m">
+				<a href="index.html" title="Home"><img src="images/uf-sig.png" class="logo" alt="University of Florida"></a>
+			</div>
+			<div class="uk-width-1-1 uk-width-expand@m">
+				<ul class="footer-social">
+					<li><a href="https://x.com/UF_CLUE/" target="_blank" rel="noopener" aria-label="CLUE on X (Twitter)"><span uk-icon="icon: twitter; ratio: 1.1"></span></a></li>
+					<li><a href="https://www.linkedin.com/company/uf-ifas-clue/" target="_blank" rel="noopener" aria-label="CLUE on LinkedIn"><span uk-icon="icon: linkedin; ratio: 1.1"></span></a></li>
+				</ul>
+			</div>
+		</div>
+
+		<div class="uk-child-width-1-2 uk-child-width-1-4@m uk-text-light footer-cols" uk-grid>
+			<div>
+				<h4 class="border-title short">Contact</h4>
+				<p><strong><a href="mailto:name@example.com">Site Feedback</a></strong><br><a href="https://ifas.ufl.edu/" target="_blank" rel="noopener">UF/IFAS Communications</a><br>2343 Mowry Rd. Bldg. 69<br>Gainesville, FL 32611<br><a href="tel:+13523922411">(352) 392-2411</a></p>
+			</div>
+			<div>
+				<h4 class="border-title short">CLUE Programs</h4>
+				<ul class="uk-list">
+					<li><a href="https://bmp.ifas.ufl.edu/" target="_blank" rel="noopener">Agricultural BMP Program</a></li>
+					<li><a href="https://ffl.ifas.ufl.edu/" target="_blank" rel="noopener">Florida-Friendly Landscaping&trade;</a></li>
+					<li><a href="https://gardeningsolutions.ifas.ufl.edu/mastergardener/" target="_blank" rel="noopener">Master Gardener Volunteers</a></li>
+					<li><a href="https://gardeningsolutions.ifas.ufl.edu/" target="_blank" rel="noopener">Gardening Solutions</a></li>
+				</ul>
+			</div>
+			<div>
+				<h4 class="border-title short">Information</h4>
+				<ul class="uk-list">
+					<li><a href="https://edis.ifas.ufl.edu/" target="_blank" rel="noopener">Ask IFAS (EDIS)</a></li>
+					<li><a href="https://sfyl.ifas.ufl.edu/find-your-local-office/" target="_blank" rel="noopener">Find Your Local Office</a></li>
+					<li><a href="https://blogs.ifas.ufl.edu/news/" target="_blank" rel="noopener">UF/IFAS News</a></li>
+					<li><a href="https://www.uff.ufl.edu/give-now/?fund_id=019305" target="_blank" rel="noopener">Make a Gift to CLUE</a></li>
+				</ul>
+			</div>
+			<div>
+				<h4 class="border-title short">Policy</h4>
+				<ul class="uk-list">
+					<li><a href="https://accessibility.ufl.edu/" target="_blank" rel="noopener">Accessibility</a></li>
+					<li><a href="https://privacy.ufl.edu/privacy-policies-and-procedures/onlineinternet-privacy-statement/" target="_blank" rel="noopener">Privacy Statement</a></li>
+					<li><a href="https://sfyl.ifas.ufl.edu/" target="_blank" rel="noopener">UF/IFAS Extension</a></li>
+					<li><a href="https://www.ufl.edu/" target="_blank" rel="noopener">University of Florida</a></li>
+				</ul>
+			</div>
+		</div>
+
+		<p class="footer-copy">&copy; <span data-current-year>2026</span> University of Florida, UF/IFAS Center for Land Use Efficiency. An Equal Opportunity Institution.</p>
+
+	</div>
+</div>
+
+</body>
+</html>

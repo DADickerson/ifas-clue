@@ -1,0 +1,56 @@
+UF/IFAS CLUE - HOW TO EDIT
+==========================
+Every page is a plain .html file. Open it in a text editor, change the words, save,
+refresh the browser.
+
+PAGES
+-----
+index.html          Home
+main-page.html      About CLUE
+sub-topic.html      Plants (Horticulture sub-topic template)
+blog-main.html      News Center (list of stories)
+story-page.html     A single news story (template)
+staff-page.html     Our Faculty
+staff-member.html   Faculty profile (template - Dr. Michael Dukes)
+contact.html        Contact Your County Office (county picker)
+stroy-page.html     Old misspelled name - it just forwards to story-page.html
+
+FINDING THINGS
+--------------
+- Search for  Lorem ipsum  to find everything that still needs real content:
+  two news stories, the story byline, Affiliated Faculty, M. Jennison Kipp's spotlight
+  text, county coordinators other than Alachua, and four links (DEI statement,
+  Dr. Dukes on Google Scholar / Scopus / X).
+- Each section starts with a comment like  <!-- Faculty spotlight  - use those to find your way.
+
+HEADER & FOOTER
+---------------
+- Copied into every page. If you change a menu item, change it in every .html file
+  (desktop menu AND the "Mobile menu" block right below it).
+- Agriculture and Community & Environment link to those sections of the live CLUE site;
+  the footer links are the real UF/IFAS + CLUE links from clue.ifas.ufl.edu.
+- Search boxes look through the page list at the top of js/site.js - add a line there
+  when you add a page.
+
+CONTACT PAGE - COUNTY PICKER
+----------------------------
+County details live in js/site.js (COUNTY_OFFICES). Alachua is filled in. To add a county:
+	'Orange': { coordinator: 'Name', phone: '407 000-0000', fax: '...', email: 'name@ufl.edu' },
+(add map: 'images/your-map.png' if you have an outline image for that county).
+
+FACULTY
+-------
+staff-member.html is the profile template. To give someone else a profile page, copy it,
+change the text/photo, and point their card's "Contact" link (in staff-page.html) at it.
+
+STYLES
+------
+css/layout.css = the original design.
+css/site.css   = additions and fixes from this clean-up. Notable fix: layout.css made every
+                 link white (a:link), so links on white backgrounds were invisible.
+js/site.js     = search, county picker, footer year.
+
+ORIGINAL FILES
+--------------
+The files as they were before this clean-up are in  _backup_before_cleanup  (next to the
+IFAS-CLUE folder).

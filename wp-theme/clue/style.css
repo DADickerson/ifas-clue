@@ -1,0 +1,10 @@
+/*
+Theme Name: UF/IFAS CLUE
+Description: WordPress theme for the UF/IFAS Center for Land Use Efficiency, built from the approved static design. Pages are made of ACF Pro sections; faculty profiles and news stories are WordPress content. Requires Advanced Custom Fields PRO.
+Version: 1.0.0
+Requires at least: 6.0
+Requires PHP: 7.4
+Text Domain: clue
+*/
+
+/* Styles live in assets/css (uikit.min.css, layout.css, site.css, sections.css). */
