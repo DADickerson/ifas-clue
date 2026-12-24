@@ -21,7 +21,7 @@ add_action( 'after_setup_theme', function () {
 add_action( 'wp_enqueue_scripts', function () {
 	wp_enqueue_style( 'clue-uikit', clue_asset( 'css/uikit.min.css' ), array(), CLUE_VERSION );
 	wp_enqueue_style( 'clue-layout', clue_asset( 'css/layout.css' ), array( 'clue-uikit' ), CLUE_VERSION );
-	wp_enqueue_style( 'clue-site', clue_asset( 'css/site.css' ), array( 'clue-layout' ), CLUE_VERSION );
+	wp_enqueue_style( 'clue-site', clue_asset( 'css/site.css' ), array( 'clue-layout' ), CLUE_VERSION . '.' . filemtime( get_template_directory() . '/assets/css/site.css' ) );
 	wp_enqueue_style( 'clue-sections', clue_asset( 'css/sections.css' ), array( 'clue-site' ), CLUE_VERSION );
 
 	wp_enqueue_script( 'clue-uikit', clue_asset( 'js/uikit.min.js' ), array(), CLUE_VERSION, false );
